@@ -23,7 +23,7 @@ const About: React.FC = () => {
               Passion for Building <span className="text-primary-500">Exceptional</span> Software
             </h2>
             <p className="text-lg text-slate-400 leading-relaxed">
-              I'm a software engineer dedicated to crafting high-quality, scalable applications. With deep expertise in the MERN stack and modern frontend frameworks, I bridge the gap between complex business requirements and elegant technical solutions.
+              I'm a software developer dedicated to crafting high-quality, scalable applications. With deep expertise in the MERN stack and modern frontend frameworks, I bridge the gap between complex business requirements and elegant technical solutions.
             </p>
           </div>
 
